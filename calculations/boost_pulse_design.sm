@@ -1,0 +1,448 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?application progid="SMath Solver" version="1.5.0.9678"?>
+<worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
+  <settings ppi="96">
+    <identity>
+      <id>9cd87ed3-b8d0-4476-93e2-1cefd93c8d5f</id>
+      <revision>3</revision>
+    </identity>
+    <calculation>
+      <precision>4</precision>
+      <exponentialThreshold>5</exponentialThreshold>
+      <trailingZeros>false</trailingZeros>
+      <significantDigitsMode>false</significantDigitsMode>
+      <mixedNumbers>false</mixedNumbers>
+      <roundingMode>0</roundingMode>
+      <approximateEqualAccuracy>3</approximateEqualAccuracy>
+      <fractions>decimal</fractions>
+    </calculation>
+    <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true" hideElementsHighlightings="true">
+      <paper id="1" orientation="Portrait" width="850" height="1100" />
+      <margins left="39" right="39" top="49" bottom="49" />
+      <header alignment="Center" color="#a9a9a9">&amp;[DATE] &amp;[TIME] - &amp;[FILENAME]</header>
+      <footer alignment="Center" color="#a9a9a9">&amp;[PAGENUM] / &amp;[COUNT]</footer>
+      <backgrounds />
+    </pageModel>
+    <dependencies>
+      <assembly name="SMath Core" version="1.75.9678.0" guid="a37cba83-b69c-4c71-9992-55ff666763bd" />
+      <assembly name="MathRegion" version="1.75.9678.0" guid="02f1ab51-215b-466e-a74d-5d8b1cf85e8d" />
+      <assembly name="PlotRegion" version="1.75.9678.0" guid="c451c2b5-798b-4f08-b9ec-b90963d1ddaa" />
+    </dependencies>
+  </settings>
+  <regions type="content">
+    <region left="54" top="0" width="74" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Vdc</e>
+          <e type="operand">6</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="27" width="82" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">C12</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">nF</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="54" width="90" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Rg</e>
+          <e type="operand">500</e>
+          <e type="operand" style="unit">kΩ</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="72" width="90" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Cg</e>
+          <e type="operand">100</e>
+          <e type="operand" style="unit">pF</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="99" width="90" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">fs</e>
+          <e type="operand">30</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="117" width="106" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Vpeak</e>
+          <e type="operand">750</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="135" width="98" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">L</e>
+          <e type="operand">16.28</e>
+          <e type="operand" style="unit">μH</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="153" width="70" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">D</e>
+          <e type="operand">0.49</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="54" top="171" width="206" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">CT</e>
+          <e type="operand">C12</e>
+          <e type="operand">Cg</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.1</e>
+          <e type="operand">10</e>
+          <e type="operand">9</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">F</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="225" width="128" height="43" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">α</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">Rg</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">CT</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="378" top="252" width="133" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">α</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">909.0909</e>
+          <e type="operand" style="unit">Hz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="297" width="249" height="56" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">β</e>
+          <e type="operand">0.5</e>
+          <e type="operand">1</e>
+          <e type="operand">Rg</e>
+          <e type="operand">CT</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="bracket">(</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">4</e>
+          <e type="operand">L</e>
+          <e type="operand">CT</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="324" width="139" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">β</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">7.4727</e>
+          <e type="operand">10</e>
+          <e type="operand">6</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">Hz</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="378" width="143" height="42" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">tm</e>
+          <e type="operand">1</e>
+          <e type="operand">β</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">β</e>
+          <e type="operand">α</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="1">-</e>
+          <e type="function" args="1">atan</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="396" width="152" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">tm</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">2.1019</e>
+          <e type="operand">10</e>
+          <e type="operand">7</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="450" width="223" height="48" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Io</e>
+          <e type="operand">Vpeak</e>
+          <e type="operand">Vdc</e>
+          <e type="operator" args="2">-</e>
+          <e type="bracket">(</e>
+          <e type="operand">β</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">CT</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operand">α</e>
+          <e type="operand">tm</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">exp</e>
+          <e type="operand">β</e>
+          <e type="operand">tm</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">sin</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="468" width="104" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Io</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">6.1168</e>
+          <e type="operand" style="unit">A</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="423" top="504" width="184" height="41" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">tp</e>
+          <e type="operand">π</e>
+          <e type="operand">β</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">4.2041</e>
+          <e type="operand">10</e>
+          <e type="operand">7</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="531" width="98" height="43" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">tL</e>
+          <e type="operand">Io</e>
+          <e type="operand">L</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operand">Vdc</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="549" width="152" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">tL</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.6597</e>
+          <e type="operand">10</e>
+          <e type="operand">5</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="594" width="68" height="41" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">DT</e>
+          <e type="operand">D</e>
+          <e type="operand">fs</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="612" width="152" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">DT</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.6333</e>
+          <e type="operand">10</e>
+          <e type="operand">5</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="54" top="666" width="260" height="75" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Lcalc</e>
+          <e type="operand">4</e>
+          <e type="operand">CT</e>
+          <e type="operand">4</e>
+          <e type="operand">β</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">Rg</e>
+          <e type="operand">CT</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="bracket">(</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">+</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">*</e>
+          <e type="bracket">(</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="423" top="702" width="168" height="33" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">Lcalc</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.628</e>
+          <e type="operand">10</e>
+          <e type="operand">5</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">H</e>
+          <e type="operator" args="2">*</e>
+        </result>
+      </math>
+    </region>
+    <region left="63" top="783" width="48" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="63" top="810" width="48" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">V</e>
+          <e type="operand">y</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="63" top="828" width="641" height="493" color="#000000" fontSize="10">
+      <plot type="2d" render="lines" scale_x="2.01746828624628" scale_y="2.01746828624628" scale_z="2.01746828624628" rotate_x="0" rotate_y="0" rotate_z="0" transpose_x="-108" transpose_y="-107" transpose_z="0">
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">sin</e>
+        </input>
+      </plot>
+    </region>
+    <region left="801" top="828" width="18" height="24" color="#000000" fontSize="10">
+      <math>
+        <input>
+          <e type="operand">0</e>
+        </input>
+      </math>
+    </region>
+  </regions>
+</worksheet>
