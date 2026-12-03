@@ -56,10 +56,10 @@ flowchart LR
 | Topic | Notes | Status |
 |---|---|---|
 | Boost-converter pulse stage sizing | [`notes/01-boost-pulse-design.md`](notes/01-boost-pulse-design.md) | ✅ done |
-| DBD reactor equivalent circuit | _TODO_ | 📖 reading |
-| Phase-shifted PWM full-bridge inverter for ozone | _TODO_ | 📖 reading |
-| LTspice simulation of one module | _TODO_ | ⏳ next |
-| Bipolar two-module timing | _TODO_ | ⏳ planned |
+| DBD reactor equivalent circuit | — | 📖 reading |
+| Phase-shifted PWM full-bridge inverter for ozone | — | 📖 reading |
+| LTspice simulation of one module | — | ⏳ next |
+| Bipolar two-module timing | — | ⏳ planned |
 
 ## ⚠️ Safety
 
